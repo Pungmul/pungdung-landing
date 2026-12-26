@@ -1,0 +1,18 @@
+{
+  "name": "풍덩 소개 | 풍물에 빠지다",
+  "short_name": "풍덩 소개",
+  "description": "풍덩의 번개, 공연, 커뮤니티 기능을 둘러보고 초대 QR 코드를 확인하세요.",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#fdfcfb",
+  "theme_color": "#fdfcfb",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
